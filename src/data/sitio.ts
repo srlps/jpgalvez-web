@@ -13,13 +13,13 @@ export const empresa = {
     linea1: "Jr. Francisco Lazo Nro. 1956",
     linea2: "Lince, Lima — Perú",
   },
-  // Solo celulares (los fijos ya no existen); los 3 reciben llamadas y WhatsApp. El primero es el principal.
+  // El primer celular es el principal para llamadas.
   celulares: [
-    { numero: "940 199 943", tel: "+51940199943" },
-    { numero: "994 192 267", tel: "+51994192267" },
-    { numero: "975 682 224", tel: "+51975682224" },
+    { numero: "940 199 943", tel: "+51940199943", whatsapp: false },
+    { numero: "994 192 267", tel: "+51994192267", whatsapp: true },
+    { numero: "975 682 224", tel: "+51975682224", whatsapp: true },
   ],
-  whatsapp: "51940199943",
+  whatsapp: { numero: "977 100 783", tel: "+51977100783", codigo: "51977100783" },
   // ⚠️ Placeholder por confirmar con el dueño: no había correo de contacto en el sitio original.
   correo: "administracion@transporteseinversionesjeanpierre.com.pe",
   facebook: "https://www.facebook.com/transportejpgalvez/",

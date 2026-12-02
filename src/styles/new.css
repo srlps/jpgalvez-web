@@ -1459,13 +1459,14 @@ p.centrado {
 /* ========== Contacto ========== */
 .contacto {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--sp-7);
   align-items: start;
 }
 
 @media (min-width: 992px) {
   .contacto {
-    grid-template-columns: 1fr 1.3fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
   }
 }
 
@@ -1482,7 +1483,12 @@ p.centrado {
 .lista-contacto > li > span {
   display: flex;
   flex-wrap: wrap;
+  min-width: 0;
   gap: var(--sp-1) var(--sp-4);
+}
+
+.lista-contacto a[href^="mailto:"] {
+  overflow-wrap: anywhere;
 }
 
 .lista-contacto__etiqueta {

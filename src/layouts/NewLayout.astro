@@ -58,7 +58,7 @@ const datosEstructurados = {
         opens: "09:00",
         closes: "17:00",
       },
-      contactPoint: empresa.celulares.map(({ tel }) => ({
+      contactPoint: [...empresa.celulares, empresa.whatsapp].map(({ tel }) => ({
         "@type": "ContactPoint",
         telephone: tel,
         contactType: "customer service",
@@ -128,7 +128,7 @@ const datosEstructurados = {
   </main>
   {mostrarChrome && <Footer />}
   {mostrarChrome && (
-    <a class="whatsapp-flotante" href={`https://wa.me/${empresa.whatsapp}`} target="_blank" rel="noopener">
+    <a class="whatsapp-flotante" href={`https://wa.me/${empresa.whatsapp.codigo}`} target="_blank" rel="noopener">
       <Icono nombre="whatsapp" size={28} />
       <span class="sr-only">Escríbanos por WhatsApp</span>
     </a>

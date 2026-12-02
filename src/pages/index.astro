@@ -24,7 +24,7 @@ const aniosExperiencia = new Date().getFullYear() - empresa.fundacion;
         <p class="lead">Desde {empresa.fundacion} trasladamos carga, mudanzas y mercadería aduanera con flota propia, personal capacitado y unidades monitoreadas por GPS.</p>
         <div class="acciones">
           <a class="btn btn--primario" href={`tel:${telPrincipal.tel}`}><Icono nombre="telefono" size={18} />Llamar ahora</a>
-          <a class="btn btn--claro btn--relleno" href={`https://wa.me/${empresa.whatsapp}`} target="_blank" rel="noopener"><Icono nombre="whatsapp" size={18} />Escribir por WhatsApp</a>
+          <a class="btn btn--claro btn--relleno" href={`https://wa.me/${empresa.whatsapp.codigo}`} target="_blank" rel="noopener"><Icono nombre="whatsapp" size={18} />Escribir por WhatsApp</a>
         </div>
       </div>
       <ul class="datos">
@@ -67,11 +67,16 @@ const aniosExperiencia = new Date().getFullYear() - empresa.fundacion;
             <span>
               <span class="lista-contacto__etiqueta">Teléfono y WhatsApp</span>
               <ul class="lista-numeros">
+                <li class="numero">
+                  <span class="numero__texto">{empresa.whatsapp.numero}</span>
+                  <a class="numero__accion" href={`tel:${empresa.whatsapp.tel}`} aria-label={`Llamar al ${empresa.whatsapp.numero}`} title="Llamar"><Icono nombre="telefono" size={18} /></a>
+                  <a class="numero__accion" href={`https://wa.me/${empresa.whatsapp.codigo}`} target="_blank" rel="noopener" aria-label={`Escribir por WhatsApp al ${empresa.whatsapp.numero}`} title="WhatsApp"><Icono nombre="whatsapp" size={18} /></a>
+                </li>
                 {empresa.celulares.map((c) => (
                   <li class="numero">
                     <span class="numero__texto">{c.numero}</span>
                     <a class="numero__accion" href={`tel:${c.tel}`} aria-label={`Llamar al ${c.numero}`} title="Llamar"><Icono nombre="telefono" size={18} /></a>
-                    <a class="numero__accion" href={`https://wa.me/${c.tel.slice(1)}`} target="_blank" rel="noopener" aria-label={`Escribir por WhatsApp al ${c.numero}`} title="WhatsApp"><Icono nombre="whatsapp" size={18} /></a>
+                    {c.whatsapp && <a class="numero__accion" href={`https://wa.me/${c.tel.slice(1)}`} target="_blank" rel="noopener" aria-label={`Escribir por WhatsApp al ${c.numero}`} title="WhatsApp"><Icono nombre="whatsapp" size={18} /></a>}
                   </li>
                 ))}
               </ul>
