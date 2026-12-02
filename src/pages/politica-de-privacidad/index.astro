@@ -1,6 +1,6 @@
 ---
 import NewLayout from "../../layouts/NewLayout.astro";
-import { empresa, ruta } from "../../data/sitio";
+import { empresa, ruta, web3forms } from "../../data/sitio";
 ---
 <NewLayout title="Política de privacidad" description="Política de privacidad de Transportes JeanPierre: qué datos recopilamos a través de nuestro formulario de contacto, para qué los usamos y cómo ejercer sus derechos." documento>
   <header class="documento__cabecera">
@@ -13,8 +13,7 @@ import { empresa, ruta } from "../../data/sitio";
   <section class="seccion">
     <div class="contenedor documento-legal">
       <h1>Política de privacidad</h1>
-      <p class="nota-revision">Borrador pendiente de revisión legal y de aprobación del dueño antes de publicarse. Antes de publicar: (1) reemplazar el correo de contacto por uno real y atendido, (2) confirmar el plazo de conservación, el proveedor de correo y que las afirmaciones sobre Web3Forms y Google coinciden con sus términos vigentes, (3) verificar con un abogado si el banco de datos debe inscribirse en el Registro Nacional de Protección de Datos Personales y si el Reglamento (D.S. 016-2024-JUS) exige algo más.</p>
-      <p>Última actualización: 2 de octubre de 2026.</p>
+      <p>Última actualización: 2 de diciembre de 2026. Versión: {web3forms.versionPolitica}.</p>
 
       <h2>1. Titular del banco de datos</h2>
       <p>{empresa.razonSocial}, con RUC {empresa.ruc} y domicilio en {empresa.direccion.linea1}, {empresa.direccion.linea2}, es titular del banco de datos personales formado con la información que usted nos proporciona a través de este sitio web.</p>
@@ -35,19 +34,20 @@ import { empresa, ruta } from "../../data/sitio";
       <h2>6. Con quién compartimos sus datos</h2>
       <p>Sus datos solo son accesibles para nuestro personal autorizado y para los proveedores que nos prestan servicios de apoyo:</p>
       <ul>
-        <li><a href="https://web3forms.com/" target="_blank" rel="noopener">Web3Forms</a>, servicio externo que recibe el formulario y lo reenvía a nuestro correo electrónico.</li>
-        <li>Nuestro proveedor de correo electrónico <mark>[nombre del proveedor]</mark>, donde recibimos y conservamos su solicitud.</li>
+        <li><a href="https://web3forms.com/privacy" target="_blank" rel="noopener">Web3Forms</a>, servicio externo que procesa el formulario y lo reenvía a nuestro correo electrónico. Según su política de privacidad, puede conservar los envíos y emplea proveedores de infraestructura y de prevención de spam.</li>
+        <li>Zoho, nuestro proveedor de correo electrónico, donde recibimos y conservamos su solicitud.</li>
         <li>Google (Firebase), que aloja este sitio y almacena el contenido que mostramos, como la lista de clientes y la galería de fotos. Los datos del formulario no se guardan allí.</li>
       </ul>
 
       <h2>7. Transferencia fuera del Perú</h2>
-      <p>Los proveedores mencionados pueden procesar datos en servidores ubicados fuera del Perú. Exigimos a estos proveedores medidas de protección adecuadas, y los datos se envían únicamente para la finalidad indicada.</p>
+      <p>Los proveedores mencionados pueden procesar datos en servidores ubicados fuera del Perú. Según su política de privacidad, Web3Forms opera desde la India y utiliza infraestructura en diversas regiones.</p>
 
       <h2>8. Cookies y servicios de terceros</h2>
       <p>Este sitio no usa cookies propias ni herramientas de analítica o publicidad. Sin embargo, incorpora servicios de Google (tipografías, mapa de ubicación y Firebase) que, al cargarse en su navegador, pueden recibir datos técnicos como su dirección IP, y el mapa puede instalar sus propias cookies. El tratamiento de esos datos se rige por la política de privacidad de Google.</p>
 
       <h2>9. Conservación</h2>
-      <p>Conservamos los datos de contacto por <mark>[2 años]</mark> desde su última comunicación, y por más tiempo solo si existe una relación comercial posterior u obligaciones legales que lo requieran. Luego los eliminamos o anonimizamos.</p>
+      <p>Conservamos los datos de contacto recibidos mediante el formulario hasta tres años desde su envío, y por más tiempo solo si existe una relación comercial posterior u obligaciones legales que lo requieran. Cuando ya no sean necesarios o venza el plazo aplicable, los eliminamos o anonimizamos.</p>
+      <p>Web3Forms indica que conserva los envíos hasta tres años desde su envío, salvo que corresponda un plazo menor según el plan o se eliminen antes. Consulte su <a href="https://web3forms.com/privacy" target="_blank" rel="noopener">política de privacidad</a> para conocer sus condiciones.</p>
 
       <h2>10. Seguridad</h2>
       <p>Adoptamos medidas técnicas y organizativas razonables para proteger sus datos contra acceso no autorizado, pérdida o alteración, como acceso restringido a la bandeja de correo y a las herramientas que administran el sitio.</p>

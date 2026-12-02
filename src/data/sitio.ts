@@ -20,7 +20,6 @@ export const empresa = {
     { numero: "975 682 224", tel: "+51975682224", whatsapp: true },
   ],
   whatsapp: { numero: "977 100 783", tel: "+51977100783", codigo: "51977100783" },
-  // ⚠️ Placeholder por confirmar con el dueño: no había correo de contacto en el sitio original.
   correo: "administracion@transporteseinversionesjeanpierre.com.pe",
   facebook: "https://www.facebook.com/transportejpgalvez/",
   horario: {
@@ -40,6 +39,7 @@ export const web3forms = {
   accessKey: "1aba2615-965d-4837-8d19-5d57ccede066",
   asunto: "Nueva solicitud de cotización desde la web",
   remitente: "Web Transportes e Inversiones JeanPierre",
+  versionPolitica: "2026-12-02.1",
 };
 
 // Sitio de una sola página: todo el menú son secciones de Inicio. "Contacto" es el único acceso al formulario.
